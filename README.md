@@ -16,7 +16,9 @@ A simple desktop GUI application built with **Python (Tkinter)** that lets you d
 
 ## 🖼️ Screenshot
 
-> Add a screenshot of your app here (e.g. `screenshots/app.png`)
+![Desktop application preview](Screenshot%20%28377%29.png)
+
+[View the second screenshot](Screenshot%20%28378%29.png)
 
 ```
 Enter YouTube Video URL: [___________________]
@@ -33,8 +35,8 @@ Enter YouTube Video URL: [___________________]
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/<your-username>/youtube-video-downloader.git
-   cd youtube-video-downloader
+   git clone https://github.com/Jadon0509/youtube-video-downloader-python.git
+   cd youtube-video-downloader-python
    ```
 
 2. Create a virtual environment (optional but recommended)
@@ -73,20 +75,20 @@ python main.py
 ## 📁 Project Structure
 
 ```
-youtube-video-downloader/
+youtube-video-downloader-python/
 ├── main.py           # Main application file
 ├── requirements.txt  # Python dependencies
 ├── README.md         # Project documentation
-└── .gitignore         # Files ignored by git
+└── gitignore          # Ignore patterns
 ```
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](../../issues).
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/Jadon0509/youtube-video-downloader-python/issues).
 
 ## 📄 License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ## ⚖️ Disclaimer
 
