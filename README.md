@@ -9,12 +9,12 @@ A simple desktop GUI application built with **Python (Tkinter)** that lets you d
 ## ✨ Features
 
 - 🎯 Simple and clean GUI interface
-- 🔗 Paste any YouTube video URL and download instantly
-- 📥 Automatically downloads the highest resolution available
+- 🔗 Validate YouTube watch, Shorts and short links before starting
+- 📥 Automatically downloads the highest resolution progressive stream available
 - ⚠️ Error handling with popup alerts
 - ✅ Success/failure notifications
 
-## 🖼️ Screenshot
+## 🖼️ Earlier interface screenshots
 
 ![Desktop application preview](Screenshot%20%28377%29.png)
 
@@ -60,7 +60,7 @@ python main.py
 
 1. Paste the YouTube video URL in the input box.
 2. Click the **Download** button.
-3. Wait for the success message — your video will be saved in the project folder.
+3. Select a destination folder. The transfer runs in the background. A matching existing file is skipped. Keep the window open until the result appears.
 
 ## ⚠️ Known Issue
 
