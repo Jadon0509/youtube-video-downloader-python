@@ -1,0 +1,29 @@
+name: Project checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python - <<'PY'
+          from main import normalize_url
+          key = "abc1234_xyz"
+          url = "https://www.youtube.com/watch?v=" + key
+          for value in [url, "https://youtu.be/"+key, "https://youtube.com/shorts/"+key]:
+              assert normalize_url(value) == url
+          for value in ["", "https://example.org/watch?v="+key, "https://youtu.be/short"]:
+              try:
+                  normalize_url(value)
+              except ValueError:
+                  continue
+              raise AssertionError(value)
+          PY
